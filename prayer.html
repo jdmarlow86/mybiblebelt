@@ -12,14 +12,14 @@
             <h1>My Bible Belt</h1>
             <p class="tagline">"Pray without ceasing" - 1 Thessalonians 5:17</p>
         </div>
-        <nav>
+                <nav aria-label="Main navigation">
             <ul>
                 <li><a href="index.html">Daily Devotional</a></li>
                 <li><a href="beginner-journey.html">Beginner's Journey</a></li>
                 <li><a href="bible-basics.html">Bible Basics</a></li>
                 <li><a href="reading-plan.html">Reading Plan</a></li>
                 <li><a href="bible-study.html">Bible Study</a></li>
-                <li><a href="prayer.html" class="active">Prayer</a></li>
+                <li><a href="prayer.html" class="active" aria-current="page">Prayer</a></li>
             </ul>
         </nav>
     </header>
@@ -126,7 +126,17 @@
                 <p class="empty-requests">There are no approved public prayer requests to display right now.</p>
             </div>
         </section>
-    </main>
+    
+        <section class="learning-path-card" aria-label="Your learning path">
+            <div class="learning-path-kicker">Your learning path · Step 5 of 5</div>
+            <h2>Prayer</h2>
+            <p>You've reached the end of this introductory path—not the end of learning. Return to any step, continue with the daily devotional, and keep asking questions.</p>
+            <div class="learning-path-actions">
+                <a class="learning-path-previous" href="bible-study.html">← Previous: Bible Study</a>
+                <a class="learning-path-next" href="index.html"><span>Continue exploring</span><strong>Daily Devotional →</strong><small>Continue with a short Scripture reading and reflection.</small></a>
+            </div>
+        </section>
+</main>
 
     <footer>
         <p>"Call unto me, and I will answer thee, and shew thee great and mighty things, which thou knowest not" - Jeremiah 33:3</p>
