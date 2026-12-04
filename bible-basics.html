@@ -13,11 +13,11 @@
             <h1>My Bible Belt</h1>
             <p class="tagline">"Thy word is a lamp unto my feet" - Psalm 119:105</p>
         </div>
-        <nav>
+                <nav aria-label="Main navigation">
             <ul>
                 <li><a href="index.html">Daily Devotional</a></li>
                 <li><a href="beginner-journey.html">Beginner's Journey</a></li>
-                <li><a href="bible-basics.html" class="active">Bible Basics</a></li>
+                <li><a href="bible-basics.html" class="active" aria-current="page">Bible Basics</a></li>
                 <li><a href="reading-plan.html">Reading Plan</a></li>
                 <li><a href="bible-study.html">Bible Study</a></li>
                 <li><a href="prayer.html">Prayer</a></li>
@@ -264,10 +264,20 @@
             <h3>Keep Studying</h3>
             <div class="article-content">
                 <p>These topics are introductions, not substitutes for reading the passages. Keep a list of questions, look up cross-references, and compare interpretations fairly.</p>
-                <p><a href="bible-study.html">Continue to Bible Study Resources</a> · <a href="prayer.html">Visit the Prayer Center</a></p>
+                <p>Continue through the learning path below when you are ready.</p>
             </div>
         </section>
-    </main>
+    
+        <section class="learning-path-card" aria-label="Your learning path">
+            <div class="learning-path-kicker">Your learning path · Step 2 of 5</div>
+            <h2>Bible Basics</h2>
+            <p>You have explored the foundations. Now put them into practice with a manageable reading rhythm.</p>
+            <div class="learning-path-actions">
+                <a class="learning-path-previous" href="beginner-journey.html">← Previous: Beginner's Journey</a>
+                <a class="learning-path-next" href="reading-plan.html"><span>Next step</span><strong>Reading Plan →</strong><small>Choose a guided plan and begin reading Scripture a little at a time.</small></a>
+            </div>
+        </section>
+</main>
 
     <footer>
         <p>"For the word of God is quick, and powerful, and sharper than any twoedged sword" - Hebrews 4:12</p>
