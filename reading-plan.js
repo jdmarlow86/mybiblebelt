@@ -188,6 +188,10 @@
                 activeDay = index;
                 renderList();
                 renderDetail();
+                document.getElementById("readingDetail").scrollIntoView({
+                    behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+                    block: "start"
+                });
             });
 
             item.append(checkbox, choose);
