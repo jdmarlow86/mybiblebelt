@@ -12,13 +12,13 @@
             <h1>My Bible Belt</h1>
             <p class="tagline">"Study to shew thyself approved unto God" - 2 Timothy 2:15</p>
         </div>
-        <nav>
+                <nav aria-label="Main navigation">
             <ul>
                 <li><a href="index.html">Daily Devotional</a></li>
                 <li><a href="beginner-journey.html">Beginner's Journey</a></li>
                 <li><a href="bible-basics.html">Bible Basics</a></li>
                 <li><a href="reading-plan.html">Reading Plan</a></li>
-                <li><a href="bible-study.html" class="active">Bible Study</a></li>
+                <li><a href="bible-study.html" class="active" aria-current="page">Bible Study</a></li>
                 <li><a href="prayer.html">Prayer</a></li>
             </ul>
         </nav>
@@ -213,7 +213,17 @@
                 </ul>
             </div>
         </section>
-    </main>
+    
+        <section class="learning-path-card" aria-label="Your learning path">
+            <div class="learning-path-kicker">Your learning path · Step 4 of 5</div>
+            <h2>Bible Study</h2>
+            <p>You have tools for reading and understanding Scripture. Continue by making space for an honest conversation with God.</p>
+            <div class="learning-path-actions">
+                <a class="learning-path-previous" href="reading-plan.html">← Previous: Reading Plan</a>
+                <a class="learning-path-next" href="prayer.html"><span>Next step</span><strong>Prayer →</strong><small>Explore prayer as a simple, sincere part of everyday life.</small></a>
+            </div>
+        </section>
+</main>
 
     <footer>
         <p>"All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness" - 2 Timothy 3:16</p>
